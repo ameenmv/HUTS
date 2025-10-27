@@ -1,8 +1,5 @@
 <template>
   <div class="smooth-wrapper">
-    <!-- Intro component - shows on all pages -->
-
-
     <div class="smooth-content">
       <router-view></router-view>
     </div>
