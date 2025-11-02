@@ -5,7 +5,7 @@
       <div
         class="py-2 px-5 text-sm bg-[#D5E798] text-[#0c310a] rounded-4xl cursor-pointer ml-1"
       >
-        Get Started
+        Get Started 
       </div>
       <div class="flex text-sm gap-1 cursor-pointer">
         Resources
